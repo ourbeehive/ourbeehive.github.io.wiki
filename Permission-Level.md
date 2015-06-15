@@ -22,12 +22,12 @@ Full access to all repositories and have admin rights to the organization. Owner
 2. 对应某一个具体的repo，可以在setting中修改该repo的Collaborators中add/remove team;
 
 ## 实践
-由于ourbeehive org中的repo暂时计划都是public的，因此Read Access权限没有太大意义，唯一的区别是可以使User显示在People列表中,暂时不打算启用.
 
 ### Team
 对应四种权限，OurBeehive中会有四个Team。
+
 1. Guest(Read Access)
-对于无法确保其代码质量，但是希望加入Org的用户，可以加入Guest Team，然后可以fork Repo，再提交pull request，经过code review后再将code merge到repo中。
+对于无法确保其代码质量，但是希望加入Org的用户，可以加入Guest Team，然后可以fork Repo，再提交pull request，经过code review后再将code merge到repo中.由于ourbeehive org中的repo暂时计划都是public的，因此Read Access权限没有太大意义，唯一的区别是可以使User显示在People列表中,暂时不打算启用.
 
 2. Member(Write Access)
 3. Admin(Admin Access)
